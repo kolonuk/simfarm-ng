@@ -1,0 +1,2 @@
+SIMFARM.EXE
+exit
